@@ -106,7 +106,7 @@ generated after the initial installation.
 
 Either enter this wiki and consult the mappings tables, or read the
 Cheat40 file inside vim, or run the fzf `:Maps` command by pressing
-`<Leader>M` in normal mode.
+`\<Leader\>M` in normal mode.
 
 # How To Read The Cheat File?
 
@@ -177,7 +177,7 @@ optional arguments:
 	-h, --help            show this help message and exit
 	--reverse             show results in bottom-up order
 	--stayOpen            don't quit LeaderF after accepting an entry
-	--input <INPUT>       specifies INPUT as the pattern inputted in advance
+	--input \<INPUT\>       specifies INPUT as the pattern inputted in advance
 	--cword               current word under cursor is inputted in advance
 	--top                 the LeaderF window is at the top of the screen
 	--bottom              the LeaderF window is at the bottom of the screen
@@ -195,9 +195,9 @@ optional arguments:
 	--next                Jump to the next result.
 	--previous            Jump to the previous result.
 	--recall              Recall last search. If the result window is closed, reopen it.
-	--popup-height <POPUP_HEIGHT>
+	--popup-height \<POPUP_HEIGHT\>
 	                      specifies the maximum height of popup window, only available in popup mode.
-	--popup-width <POPUP_WIDTH>
+	--popup-width \<POPUP_WIDTH\>
 	                      specifies the width of popup window, only available in popup mode.
 	--no-sort             do not sort the result.
 	--case-insensitive    fuzzy search case insensitively.
@@ -224,7 +224,7 @@ My own humble plugin for integrating dict cli into vim in a seamless way.
 
 You can either place your cursor on a word and issue `:Dict`, or optionally map
 it to a key:
-	`nnoremap <F2> :Dict<CR>`
+	`nnoremap \<F2\> :Dict\<CR\>`
 
 See: https://github.com/wolandark/vimdict
 
@@ -334,7 +334,7 @@ files, rename, copy, paste etc from explorer
 
 **Usability, Enhancements**
 * 	Plug 'ryanoasis/vim-devicons'
-* 	Plug 'junegunn/fzf', { 'do': { -> fzf#install() } }
+* 	Plug 'junegunn/fzf', { 'do': { -\> fzf#install() } }
 * 	Plug 'junegunn/fzf.vim'
 * 	Plug 'junegunn/vim-peekaboo'
 * 	Plug 'itchyny/lightline.vim'
@@ -374,9 +374,9 @@ files, rename, copy, paste etc from explorer
 | gr         | References               |
 | [g         | Diagnostics Prev         |
 | ]g         | Diagnostics Next         |
-| <leader>ca | Code Action              |
-| <leader>f  | Format Selected Code     |
-| <leader>?  | diagnostic Info          |
+| \<leader\>ca | Code Action              |
+| \<leader\>f  | Format Selected Code     |
+| \<leader\>?  | diagnostic Info          |
 | K          | Show Hover Documentation |
 | \rc        | Restart CoC              |
 
@@ -385,65 +385,65 @@ files, rename, copy, paste etc from explorer
 
 | Keys        | Function                                  |
 | ---         | ---                                       |
-| <F6>        | Turn on SpellChecking                     |
-| <F8>        | Compile and Run Basic C Code              |
-| <F12>       | Execute Bash, Python, Nodejs & Go Files   |
+| \<F6\>        | Turn on SpellChecking                     |
+| \<F8\>        | Compile and Run Basic C Code              |
+| \<F12\>       | Execute Bash, Python, Nodejs & Go Files   |
 | gs          | Fix Spelling To The First Immediate Match |
-| <ESC><ESC>  | Turn Off Search Highlights                |
+| \<ESC\>\<ESC\>  | Turn Off Search Highlights                |
 | \a          | Auto Save Toggle                          |
 | \t          | FloatermToggle                            |
-| <leader>M   | Maps                                      |
-| <PageUp>    | Buffer Next                               |
-| <PageDown>  | Buffer Previous                           |
-| <Del>       | Buffer Delete                             |
-| <leader>\   | Border Around Current Line Using Toilet   |
-| <leader>e   | File Explorer                             |
-| <leader>T   | New Tab                                   |
-| <leader>mk  | Make View                                 |
-| <leader>i   | Startify Dashboard                        |
-| <leader>S   | Add Empty Line Above & Below Current Line |
-| <leader>[   | Add Empty Line Above                      |
-| <leader>]   | Add Empty Line Below                      |
-| <leader>w   | Save                                      |
-| <leader>so  | Save & Source Buffer                      |
-| <leader>k   | Move Line Up                              |
-| <leader>j   | Move Line Down                            |
+| \<leader\>M   | Maps                                      |
+| \<PageUp\>    | Buffer Next                               |
+| \<PageDown\>  | Buffer Previous                           |
+| \<Del\>       | Buffer Delete                             |
+| \<leader\>\   | Border Around Current Line Using Toilet   |
+| \<leader\>e   | File Explorer                             |
+| \<leader\>T   | New Tab                                   |
+| \<leader\>mk  | Make View                                 |
+| \<leader\>i   | Startify Dashboard                        |
+| \<leader\>S   | Add Empty Line Above & Below Current Line |
+| \<leader\>[   | Add Empty Line Above                      |
+| \<leader\>]   | Add Empty Line Below                      |
+| \<leader\>w   | Save                                      |
+| \<leader\>so  | Save & Source Buffer                      |
+| \<leader\>k   | Move Line Up                              |
+| \<leader\>j   | Move Line Down                            |
 | K           | Move Line Up In Visual Mode               |
 | J           | Move Line Down In Visual Mode             |
-| jj          | <ESC>                                     |
-| <leader>pli | PlugInstall                               |
-| <leader>plc | PlugClean                                 |
-| <leader>plu | PlugUpdate                                |
-| <leader>pld | PlugUpgrade                               |
+| jj          | \<ESC\>                                     |
+| \<leader\>pli | PlugInstall                               |
+| \<leader\>plc | PlugClean                                 |
+| \<leader\>plu | PlugUpdate                                |
+| \<leader\>pld | PlugUpgrade                               |
 
 ## Split Navigation 
 
 | Key       | Function                 |
 | ---       | ---                      |
-| <C-h>     | Focus Left Split         |
-| <C-j>     | Focus Bottom Split       |
-| <C-k>     | Focus Top Split          |
-| <C-l>     | Focus Right Split        |
-| <C-LEFT>  | Focus Left Split         |
-| <C-DOWN>  | Focus Bottom Split       |
-| <C-UP>    | Focus Top Split          |
-| <C-RIGHT> | Focus Right Split        |
-| <leader>R | Rotate Window Up/Left    |
-| <leader>r | Rotate Window Down/Right |
-| <s-Right> | Resize Split Right       |
-| <s-LEFT>  | Resize Split Left        |
-| <s-UP>    | Resize Split Up          |
-| <s-DOWN>  | Resize Split Down        |
+| \<C-h\>     | Focus Left Split         |
+| \<C-j\>     | Focus Bottom Split       |
+| \<C-k\>     | Focus Top Split          |
+| \<C-l\>     | Focus Right Split        |
+| \<C-LEFT\>  | Focus Left Split         |
+| \<C-DOWN\>  | Focus Bottom Split       |
+| \<C-UP\>    | Focus Top Split          |
+| \<C-RIGHT\> | Focus Right Split        |
+| \<leader\>R | Rotate Window Up/Left    |
+| \<leader\>r | Rotate Window Down/Right |
+| \<s-Right\> | Resize Split Right       |
+| \<s-LEFT\>  | Resize Split Left        |
+| \<s-UP\>    | Resize Split Up          |
+| \<s-DOWN\>  | Resize Split Down        |
 
 ## Tabs 
 
 | Key          | Function                       |
 | ---          | ---                            |
-| <M-Left>     | Tab Previous                   |
-| <M-Right>    | Tab Next                       |
-| <leader>1..9 | Go To Corresponding Tab Number |
-| <leader>0    | Tab Last                       |
-| <leader>x    | Tab Close                      |
+| \<M-Left\>     | Tab Previous                   |
+| \<M-Right\>    | Tab Next                       |
+| \<leader\>1..9 | Go To Corresponding Tab Number |
+| \<leader\>0    | Tab Last                       |
+| \<leader\>x    | Tab Close                      |
 
 ## FZF 
 Other than `:Colors` and `:Buffers`, the rest of these are commented out. You can enable them at your will.
@@ -451,39 +451,39 @@ Other than `:Colors` and `:Buffers`, the rest of these are commented out. You ca
 | Key         | Function |
 | ---         | ---      |
 | \c          | Colors   |
-| <leader>b   | Buffers  |
-| <leader>ff  | Files    |
-| <leader>W   | Windows  |
-| <leader>h   | History  |
-| <leader>hc  | History  |
-| <leader>rg  | Ripgrep  |
-| <leader>li  | Lines    |
-| <leader>bli | BLines   |
-| <leader>ma  | Marks    |
-| <leader>sn  | Snippets |
-| <leader>com | Commands |
-| <leader>ag  | Ag       |
-| <leader>tag | Tags     |
+| \<leader\>b   | Buffers  |
+| \<leader\>ff  | Files    |
+| \<leader\>W   | Windows  |
+| \<leader\>h   | History  |
+| \<leader\>hc  | History  |
+| \<leader\>rg  | Ripgrep  |
+| \<leader\>li  | Lines    |
+| \<leader\>bli | BLines   |
+| \<leader\>ma  | Marks    |
+| \<leader\>sn  | Snippets |
+| \<leader\>com | Commands |
+| \<leader\>ag  | Ag       |
+| \<leader\>tag | Tags     |
 
 ## Aligning Text 
 
 | Key  | Function          |
 | ---  | ---               |
-| \\ta | Tabularize Tables |
+| \\\ta | Tabularize Tables |
 
 ## Enuch Shell Commands 
 Other than ':Chmod', the rest of these are commented out. You can enable them at your will.
 
 | Key         | Function  |
 | ---         | ---       |
-| <leader>ch  | Chmod +x  |
-| <leader>suw | SudoWrite |
-| <leader>sue | SudoEdit  |
-| <leader>rm  | Remove    |
-| <leader>del | Delete!   |
-| <leader>mv  | Move      |
-| <leader>dup | Duplicate |
-| <leader>mkd | Mkdir     |
+| \<leader\>ch  | Chmod +x  |
+| \<leader\>suw | SudoWrite |
+| \<leader\>sue | SudoEdit  |
+| \<leader\>rm  | Remove    |
+| \<leader\>del | Delete!   |
+| \<leader\>mv  | Move      |
+| \<leader\>dup | Duplicate |
+| \<leader\>mkd | Mkdir     |
 
 ## Floaterm 
 
@@ -495,39 +495,39 @@ Other than ':Chmod', the rest of these are commented out. You can enable them at
 | \p         | FloatermPrev           |
 | \v         | vifm Inside FloaTerm   |
 | \ra        | ranger Inside FloaTerm |
-| \\tr       | Terminal Right         |
-| \\tb       | Terminal Bottom        |
+| \\\tr       | Terminal Right         |
+| \\\tb       | Terminal Bottom        |
 | \rg        | Run Go In Terminal     |
 | \rb        | Run Bash In Terminal   |
 | \rj        | Run Nodejs In Terminal |
 | \rp        | Run Python In Terminal |
-| <leader>lf | Lf                     |
+| \<leader\>lf | Lf                     |
 
 ## Terminal 
 
 | Key       | Function                                   |
 | ---       | ---                                        |
-| <leader>' | Vim's Terminal                             |
+| \<leader\>' | Vim's Terminal                             |
 | \l        | Clear Terminal In the Background (For F12) |
-| <C-j>     | Focus Bottom                               |
-| <C-k>     | Focus Top                                  |
-| <C-DOWN>  | Focus Bottom                               |
-| <C-UP>    | Focus Top                                  |
+| \<C-j\>     | Focus Bottom                               |
+| \<C-k\>     | Focus Top                                  |
+| \<C-DOWN\>  | Focus Bottom                               |
+| \<C-UP\>    | Focus Top                                  |
 
 ## Snippets 
 
 | Key   | Function                                      |
 | ---   | ---                                           |
-| <C-j> | Expand Snippet & Jump Forward In Placeholders |
-| <C-k> | Jump Backward In  Placeholders                |
-| <C-l> | List Snippets                                 |
+| \<C-j\> | Expand Snippet & Jump Forward In Placeholders |
+| \<C-k\> | Jump Backward In  Placeholders                |
+| \<C-l\> | List Snippets                                 |
 
 ## bilingual 
 
 | Key   | Function                    |
 | ---   | ---                         |
-| <C-p> | SwitchKeymap In Insert Mode |
-| <C-p> | SwitchKeymap In Normal Mode |
+| \<C-p\> | SwitchKeymap In Insert Mode |
+| \<C-p\> | SwitchKeymap In Normal Mode |
 
 ## Unimpaired 
 
@@ -541,10 +541,11 @@ Other than ':Chmod', the rest of these are commented out. You can enable them at
 | ]a       | :next                                                  |
 | [A       | :first                                                 |
 | ]A       | :last                                                  |
-| [<Space> | Add [count] blank lines above the cursor.              |
-| ]<Space> | Add [count] blank lines below the cursor.              |
+| [\<Space\> | Add [count] blank lines above the cursor.              |
+| ]\<Space\> | Add [count] blank lines below the cursor.              |
 | [e       | Exchange the current line with [count] lines above it. |
 | ]e       | Exchange the current line with [count] lines below it. |
 
 See: https://github.com/tpope/vim-unimpaired/blob/master/doc/unimpaired.txt) for more
+
 
