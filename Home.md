@@ -1,5 +1,6 @@
 #  Index of Topics:
-
+* [How To Setup TERM](#how-to-setup-term)
+* [How To Setup Tmux For Good Colors](#how-to-setup-tmux-for-good-colors)
 * [How To Use This Wiki](#how-to-use-this-wiki)  
 * [How To Update Wim](#how-to-update-wim)  
 * [What Are All These Set Options Doing](#what-are-all-these-set-options-doing)  
@@ -33,6 +34,23 @@
 *     [Snippets](#snippets ) 
 *     [bilingual](#bilingual ) 
 *     [Unimpaired](#unimpaired ) 
+
+# How To Setup TERM
+Depending on your SHELL, in your `~/.shellrc` (for example: ~/.bashrc or ~/.zshrc), add the following line:
+
+`TERM=xterm-256color`
+
+Relaunch the terminal or source your `~/.shellrc`
+
+This ensures that your terminal will use 256colors. XTerm, RXVT and almost every other terminal emulator are capable of displaying 256colors or termguicolors.
+
+# How To Setup Tmux For Good Colors
+Add the following lines to your `~/.tmux.conf`:
+
+```
+set -g default-terminal "xterm-256color"
+set-option -sa terminal-overrides ",xterm-256color:Tc"
+```
 
 # How To Use This Wiki
 
